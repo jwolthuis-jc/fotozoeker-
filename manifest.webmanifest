@@ -1,0 +1,13 @@
+{
+  "name": "Fotozoeker",
+  "short_name": "Fotozoeker",
+  "description": "Doorzoek je foto's lokaal op onderwerp.",
+  "lang": "nl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f3eb",
+  "theme_color": "#f7f3eb",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
